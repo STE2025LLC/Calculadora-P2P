@@ -1,49 +1,51 @@
 {
-  "updated_at": "2026-12-03T03:39:02.665727+00:00",
+  "updated_at": "2026-12-04T04:58:29.294155+00:00",
   "bcb_fecha_corte": null,
   "p2p": null,
   "bancos": [
     {
       "banco": "Unión",
-      "compra": 10.96,
-      "venta": 12.26,
+      "compra": 11.03,
+      "venta": 12.33,
       "fuente": "bancounion.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-04T04:58:29.294155+00:00"
     },
     {
       "banco": "BCP",
-      "compra": 11.46,
-      "venta": 12.26,
+      "compra": 11.57,
+      "venta": 12.37,
       "fuente": "bcp.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-04T04:58:29.294155+00:00"
     },
     {
       "banco": "BISA",
       "compra": 11.26,
       "venta": 12.19,
       "fuente": "bisa.com",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-03T03:39:02.665727+00:00",
+      "desactualizado": true
     },
     {
       "banco": "BNB",
       "compra": 11.26,
       "venta": 12.26,
       "fuente": "bnb.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-03T03:39:02.665727+00:00",
+      "desactualizado": true
     },
     {
       "banco": "BancoSol",
-      "compra": 10.76,
-      "venta": 12.21,
+      "compra": 10.83,
+      "venta": 12.28,
       "fuente": "bancosol.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-04T04:58:29.294155+00:00"
     },
     {
       "banco": "Mercantil SC",
-      "compra": 10.86,
-      "venta": 12.26,
+      "compra": 10.97,
+      "venta": 12.37,
       "fuente": "bmsc.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-04T04:58:29.294155+00:00"
     },
     {
       "banco": "Ganadero",
@@ -59,28 +61,29 @@
       "compra": 10.96,
       "venta": 12.26,
       "fuente": "baneco.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-03T03:39:02.665727+00:00",
+      "desactualizado": true
     },
     {
       "banco": "FIE",
-      "compra": 10.96,
-      "venta": 12.31,
+      "compra": 11.07,
+      "venta": 12.42,
       "fuente": "bancofie.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-04T04:58:29.294155+00:00"
     },
     {
       "banco": "Fortaleza",
-      "compra": 11.66,
-      "venta": 12.26,
+      "compra": 11.73,
+      "venta": 12.33,
       "fuente": "bancofortaleza.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-04T04:58:29.294155+00:00"
     },
     {
       "banco": "Pyme de la Comunidad",
-      "compra": 11.56,
-      "venta": 12.21,
+      "compra": 11.67,
+      "venta": 12.32,
       "fuente": "bco.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00"
+      "actualizado": "2026-12-04T04:58:29.294155+00:00"
     },
     {
       "banco": "Nación Argentina",
@@ -92,7 +95,10 @@
     }
   ],
   "errores": [
-    "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,38555 bs.', 't. cambio oficial 11,96 bs.', 't. cambio venta 12,26 bs.', 't. cambio compra 10,80 bs.']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,38555 bs. t. cambio oficial 11,96 bs. t. cambio venta 12,26 bs. t. cambio compra 10,80 bs. euro 12,99209 bs. cap 31.10.2026: 13.24% t",
+    "BISA: ValueError: no encontré «d[oó]lar\\s+compra»",
+    "BNB: AttributeError: 'NoneType' object has no attribute 'group'",
+    "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,38679 bs.', 't. cambio venta 12,37 bs.', 't. cambio compra 10,80 bs.', 'ufv 0,01%']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,38679 bs. t. cambio oficial t. cambio venta 12,37 bs. t. cambio compra 10,80 bs. euro cap 31.10.2026: 13.24% tre: mn 3,83% me 0,63% m",
+    "Económico: HTTPError: 503 Server Error: Service Unavailable for url: https://www.baneco.com.bo/",
     "Nación Argentina: HTTPError: 404 Client Error: Not Found for url: https://www.bna.com.bo/Home/CargarCotizaciones"
   ]
 }
