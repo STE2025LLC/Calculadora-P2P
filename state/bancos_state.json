@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:22:25.964990+00:00",
+  "updated_at": "2026-12-05T12:26:28.234728+00:00",
   "bcb_fecha_corte": null,
   "p2p": null,
   "bancos": [
@@ -8,43 +8,42 @@
       "compra": 11.07,
       "venta": 12.37,
       "fuente": "bancounion.com.bo",
-      "actualizado": "2026-12-05T03:22:25.964990+00:00"
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "BCP",
-      "compra": 11.57,
-      "venta": 12.37,
+      "compra": 11.59,
+      "venta": 12.39,
       "fuente": "bcp.com.bo",
-      "actualizado": "2026-12-05T03:22:25.964990+00:00"
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "BISA",
-      "compra": 11.37,
-      "venta": 12.3,
+      "compra": 11.39,
+      "venta": 12.32,
       "fuente": "bisa.com",
-      "actualizado": "2026-12-05T03:22:25.964990+00:00"
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "BNB",
-      "compra": 11.26,
-      "venta": 12.26,
+      "compra": 11.39,
+      "venta": 12.39,
       "fuente": "bnb.com.bo",
-      "actualizado": "2026-12-03T03:39:02.665727+00:00",
-      "desactualizado": true
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "BancoSol",
       "compra": 10.86,
       "venta": 12.32,
       "fuente": "bancosol.com.bo",
-      "actualizado": "2026-12-05T03:22:25.964990+00:00"
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "Mercantil SC",
-      "compra": 10.97,
-      "venta": 12.37,
+      "compra": 10.99,
+      "venta": 12.39,
       "fuente": "bmsc.com.bo",
-      "actualizado": "2026-12-05T03:22:25.964990+00:00"
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "Ganadero",
@@ -57,31 +56,31 @@
     },
     {
       "banco": "Económico",
-      "compra": 11.07,
-      "venta": 12.37,
+      "compra": 11.09,
+      "venta": 12.39,
       "fuente": "baneco.com.bo",
-      "actualizado": "2026-12-05T03:22:25.964990+00:00"
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "FIE",
-      "compra": 11.07,
-      "venta": 12.42,
+      "compra": 11.09,
+      "venta": 12.44,
       "fuente": "bancofie.com.bo",
-      "actualizado": "2026-12-05T03:22:25.964990+00:00"
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "Fortaleza",
-      "compra": 11.77,
-      "venta": 12.37,
+      "compra": 11.79,
+      "venta": 12.39,
       "fuente": "bancofortaleza.com.bo",
-      "actualizado": "2026-12-05T03:22:25.964990+00:00"
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "Pyme de la Comunidad",
-      "compra": 11.67,
-      "venta": 12.32,
+      "compra": 11.69,
+      "venta": 12.34,
       "fuente": "bco.com.bo",
-      "actualizado": "2026-12-05T03:22:25.964990+00:00"
+      "actualizado": "2026-12-05T12:26:28.234728+00:00"
     },
     {
       "banco": "Nación Argentina",
@@ -93,8 +92,7 @@
     }
   ],
   "errores": [
-    "BNB: AttributeError: 'NoneType' object has no attribute 'group'",
-    "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,38679 bs.', 't. cambio oficial 12,07 bs.', 't. cambio venta 12,37 bs.', 't. cambio compra 10,80 bs.']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,38679 bs. t. cambio oficial 12,07 bs. t. cambio venta 12,37 bs. t. cambio compra 10,80 bs. euro 13,05246 bs. cap 30.11.2026: 13.06% t",
+    "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,38741 bs.', 't. cambio oficial 12,09 bs.', 't. cambio venta 12,39 bs.', 't. cambio compra 10,80 bs.']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,38741 bs. t. cambio oficial 12,09 bs. t. cambio venta 12,39 bs. t. cambio compra 10,80 bs. euro 13,09221 bs. cap 30.11.2026: 13.06% t",
     "Nación Argentina: HTTPError: 404 Client Error: Not Found for url: https://www.bna.com.bo/Home/CargarCotizaciones"
   ]
 }
