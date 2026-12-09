@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:01:28.826945+00:00",
+  "updated_at": "2026-12-09T06:57:17.037799+00:00",
   "bcb_fecha_corte": null,
   "p2p": null,
   "bancos": [
@@ -8,42 +8,42 @@
       "compra": 11.1,
       "venta": 12.4,
       "fuente": "bancounion.com.bo",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "BCP",
-      "compra": 11.6,
-      "venta": 12.4,
+      "compra": 11.58,
+      "venta": 12.38,
       "fuente": "bcp.com.bo",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "BISA",
-      "compra": 11.4,
-      "venta": 12.23,
+      "compra": 11.38,
+      "venta": 12.21,
       "fuente": "bisa.com",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "BNB",
-      "compra": 11.4,
-      "venta": 12.4,
+      "compra": 11.38,
+      "venta": 12.38,
       "fuente": "bnb.com.bo",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "BancoSol",
       "compra": 10.89,
       "venta": 12.35,
       "fuente": "bancosol.com.bo",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "Mercantil SC",
-      "compra": 11.0,
-      "venta": 12.4,
+      "compra": 10.98,
+      "venta": 12.38,
       "fuente": "bmsc.com.bo",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "Ganadero",
@@ -56,31 +56,31 @@
     },
     {
       "banco": "Económico",
-      "compra": 11.1,
-      "venta": 12.4,
+      "compra": 11.08,
+      "venta": 12.38,
       "fuente": "baneco.com.bo",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "FIE",
-      "compra": 11.1,
-      "venta": 12.45,
+      "compra": 11.08,
+      "venta": 12.43,
       "fuente": "bancofie.com.bo",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "Fortaleza",
       "compra": 11.8,
       "venta": 12.4,
       "fuente": "bancofortaleza.com.bo",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "Pyme de la Comunidad",
-      "compra": 11.7,
-      "venta": 12.35,
+      "compra": 11.68,
+      "venta": 12.33,
       "fuente": "bco.com.bo",
-      "actualizado": "2026-12-08T22:01:28.826945+00:00"
+      "actualizado": "2026-12-09T06:57:17.037799+00:00"
     },
     {
       "banco": "Nación Argentina",
@@ -92,7 +92,7 @@
     }
   ],
   "errores": [
-    "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,38927 bs.', 't. cambio oficial 12,10 bs.', 't. cambio venta 12,40 bs.', 't. cambio compra 10,80 bs.']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,38927 bs. t. cambio oficial 12,10 bs. t. cambio venta 12,40 bs. t. cambio compra 10,80 bs. euro 13,15518 bs. cap 30.11.2026: 13.06% t",
+    "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,38989 bs.', 't. cambio oficial 12,08 bs.', 't. cambio venta 12,38 bs.', 't. cambio compra 10,80 bs.']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,38989 bs. t. cambio oficial 12,08 bs. t. cambio venta 12,38 bs. t. cambio compra 10,80 bs. euro 13,12487 bs. cap 30.11.2026: 13.06% t",
     "Nación Argentina: HTTPError: 404 Client Error: Not Found for url: https://www.bna.com.bo/Home/CargarCotizaciones"
   ]
 }
