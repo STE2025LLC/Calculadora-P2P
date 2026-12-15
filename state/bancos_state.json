@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:08:21.075384+00:00",
+  "updated_at": "2026-12-15T05:29:18.203009+00:00",
   "bcb_fecha_corte": null,
   "p2p": null,
   "bancos": [
@@ -8,35 +8,35 @@
       "compra": 10.91,
       "venta": 12.21,
       "fuente": "bancounion.com.bo",
-      "actualizado": "2026-12-14T08:08:21.075384+00:00"
+      "actualizado": "2026-12-15T05:29:18.203009+00:00"
     },
     {
       "banco": "BCP",
-      "compra": 11.41,
-      "venta": 12.21,
+      "compra": 11.37,
+      "venta": 12.17,
       "fuente": "bcp.com.bo",
-      "actualizado": "2026-12-14T08:08:21.075384+00:00"
+      "actualizado": "2026-12-15T05:29:18.203009+00:00"
     },
     {
       "banco": "BISA",
-      "compra": 11.21,
-      "venta": 12.04,
+      "compra": 11.17,
+      "venta": 12.0,
       "fuente": "bisa.com",
-      "actualizado": "2026-12-14T08:08:21.075384+00:00"
+      "actualizado": "2026-12-15T05:29:18.203009+00:00"
     },
     {
       "banco": "BNB",
-      "compra": 11.11,
-      "venta": 12.21,
+      "compra": 11.07,
+      "venta": 12.17,
       "fuente": "bnb.com.bo",
-      "actualizado": "2026-12-14T08:08:21.075384+00:00"
+      "actualizado": "2026-12-15T05:29:18.203009+00:00"
     },
     {
       "banco": "BancoSol",
-      "compra": 10.8,
-      "venta": 12.25,
+      "compra": 10.72,
+      "venta": 12.16,
       "fuente": "bancosol.com.bo",
-      "actualizado": "2026-12-14T08:08:21.075384+00:00"
+      "actualizado": "2026-12-15T05:29:18.203009+00:00"
     },
     {
       "banco": "Mercantil SC",
@@ -57,10 +57,10 @@
     },
     {
       "banco": "Económico",
-      "compra": 10.91,
-      "venta": 12.21,
+      "compra": 10.87,
+      "venta": 12.17,
       "fuente": "baneco.com.bo",
-      "actualizado": "2026-12-14T08:08:21.075384+00:00"
+      "actualizado": "2026-12-15T05:29:18.203009+00:00"
     },
     {
       "banco": "FIE",
@@ -75,14 +75,14 @@
       "compra": 11.61,
       "venta": 12.21,
       "fuente": "bancofortaleza.com.bo",
-      "actualizado": "2026-12-14T08:08:21.075384+00:00"
+      "actualizado": "2026-12-15T05:29:18.203009+00:00"
     },
     {
       "banco": "Pyme de la Comunidad",
-      "compra": 11.51,
-      "venta": 12.16,
+      "compra": 11.47,
+      "venta": 12.12,
       "fuente": "bco.com.bo",
-      "actualizado": "2026-12-14T08:08:21.075384+00:00"
+      "actualizado": "2026-12-15T05:29:18.203009+00:00"
     },
     {
       "banco": "Nación Argentina",
@@ -94,8 +94,8 @@
     }
   ],
   "errores": [
-    "Mercantil SC: ConnectTimeout: HTTPSConnectionPool(host='backportal.bmsc.com.bo', port=1443): Max retries exceeded with url: /api/bmscservices/tipotre (Caused by ConnectTimeoutError(<HTTPSConnection(host='backportal.bmsc.com.bo', port=1443) at 0x723c8c64a0c0>, 'Connection to backportal.bmsc.com.bo timed out. (connect timeout=10)'))",
-    "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,39327 bs.', 't. cambio oficial 11,91 bs.', 't. cambio venta 12,21 bs.', 't. cambio compra 10,80 bs.']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,39327 bs. t. cambio oficial 11,91 bs. t. cambio venta 12,21 bs. t. cambio compra 10,80 bs. euro 12,84255 bs. cap 30.11.2026: 13.06% t",
+    "Mercantil SC: ConnectTimeout: HTTPSConnectionPool(host='backportal.bmsc.com.bo', port=1443): Max retries exceeded with url: /api/bmscservices/tipotre (Caused by ConnectTimeoutError(<HTTPSConnection(host='backportal.bmsc.com.bo', port=1443) at 0x7738207bda30>, 'Connection to backportal.bmsc.com.bo timed out. (connect timeout=10)'))",
+    "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,39396 bs.', 't. cambio oficial 11,87 bs.', 't. cambio venta 12,17 bs.', 't. cambio compra 10,80 bs.']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,39396 bs. t. cambio oficial 11,87 bs. t. cambio venta 12,17 bs. t. cambio compra 10,80 bs. euro 12,75431 bs. cap 30.11.2026: 13.06% t",
     "FIE: HTTPError: 403 Client Error: Forbidden for url: https://www.bancofie.com.bo/api/tcl",
     "Nación Argentina: HTTPError: 404 Client Error: Not Found for url: https://www.bna.com.bo/Home/CargarCotizaciones"
   ]
