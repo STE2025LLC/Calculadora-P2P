@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:35:52.257383+00:00",
+  "updated_at": "2026-12-20T15:03:07.872579+00:00",
   "bcb_fecha_corte": null,
   "p2p": null,
   "bancos": [
@@ -8,36 +8,35 @@
       "compra": 10.74,
       "venta": 12.04,
       "fuente": "bancounion.com.bo",
-      "actualizado": "2026-12-20T08:35:52.257383+00:00"
+      "actualizado": "2026-12-20T15:03:07.872579+00:00"
     },
     {
       "banco": "BCP",
       "compra": 11.24,
       "venta": 12.04,
       "fuente": "bcp.com.bo",
-      "actualizado": "2026-12-20T08:35:52.257383+00:00"
+      "actualizado": "2026-12-20T15:03:07.872579+00:00"
     },
     {
       "banco": "BISA",
       "compra": 11.04,
       "venta": 11.95,
       "fuente": "bisa.com",
-      "actualizado": "2026-12-20T02:08:17.023797+00:00",
-      "desactualizado": true
+      "actualizado": "2026-12-20T15:03:07.872579+00:00"
     },
     {
       "banco": "BNB",
       "compra": 10.94,
       "venta": 12.04,
       "fuente": "bnb.com.bo",
-      "actualizado": "2026-12-20T08:35:52.257383+00:00"
+      "actualizado": "2026-12-20T15:03:07.872579+00:00"
     },
     {
       "banco": "BancoSol",
       "compra": 10.57,
       "venta": 11.99,
       "fuente": "bancosol.com.bo",
-      "actualizado": "2026-12-20T08:35:52.257383+00:00"
+      "actualizado": "2026-12-20T15:03:07.872579+00:00"
     },
     {
       "banco": "Mercantil SC",
@@ -61,8 +60,7 @@
       "compra": 10.74,
       "venta": 12.04,
       "fuente": "baneco.com.bo",
-      "actualizado": "2026-12-20T02:08:17.023797+00:00",
-      "desactualizado": true
+      "actualizado": "2026-12-20T15:03:07.872579+00:00"
     },
     {
       "banco": "FIE",
@@ -77,14 +75,14 @@
       "compra": 11.44,
       "venta": 12.04,
       "fuente": "bancofortaleza.com.bo",
-      "actualizado": "2026-12-20T08:35:52.257383+00:00"
+      "actualizado": "2026-12-20T15:03:07.872579+00:00"
     },
     {
       "banco": "Pyme de la Comunidad",
       "compra": 11.34,
       "venta": 11.99,
       "fuente": "bco.com.bo",
-      "actualizado": "2026-12-20T08:35:52.257383+00:00"
+      "actualizado": "2026-12-20T15:03:07.872579+00:00"
     },
     {
       "banco": "Nación Argentina",
@@ -96,10 +94,8 @@
     }
   ],
   "errores": [
-    "BISA: HTTPError: 403 Client Error: Forbidden for url: https://www.bisa.com/",
-    "Mercantil SC: ConnectTimeout: HTTPSConnectionPool(host='backportal.bmsc.com.bo', port=1443): Max retries exceeded with url: /api/bmscservices/tipotre (Caused by ConnectTimeoutError(<HTTPSConnection(host='backportal.bmsc.com.bo', port=1443) at 0x7f1eb8a56ba0>, 'Connection to backportal.bmsc.com.bo timed out. (connect timeout=10)'))",
+    "Mercantil SC: ConnectTimeout: HTTPSConnectionPool(host='backportal.bmsc.com.bo', port=1443): Max retries exceeded with url: /api/bmscservices/tipotre (Caused by ConnectTimeoutError(<HTTPSConnection(host='backportal.bmsc.com.bo', port=1443) at 0x7fe1b8e17020>, 'Connection to backportal.bmsc.com.bo timed out. (connect timeout=10)'))",
     "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,39741 bs.', 't. cambio oficial 11,74 bs.', 't. cambio venta 12,04 bs.', 't. cambio compra 10,80 bs.']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,39741 bs. t. cambio oficial 11,74 bs. t. cambio venta 12,04 bs. t. cambio compra 10,80 bs. euro 12,54649 bs. cap 30.11.2026: 13.06% t",
-    "Económico: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
     "FIE: HTTPError: 403 Client Error: Forbidden for url: https://www.bancofie.com.bo/api/tcl",
     "Nación Argentina: HTTPError: 404 Client Error: Not Found for url: https://www.bna.com.bo/Home/CargarCotizaciones"
   ]
