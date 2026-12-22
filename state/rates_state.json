@@ -1,10 +1,10 @@
 {
   "oficial": 11.71,
   "paralelo": 11.8,
-  "last_daily_summary_date": "2026-12-21",
+  "last_daily_summary_date": "2026-12-22",
   "oficial_src": "bo.dolarapi.com (respaldo, puede tener retraso)",
   "paralelo_src": "Binance P2P directo",
-  "eur_usdt": 0.941,
+  "eur_usdt": 0.94,
   "eur_usdt_src": "Binance P2P directo (Wise/Santander, sin pedir BTC)",
-  "updated_at": "2026-12-22T09:20:28.013738-04:00"
+  "updated_at": "2026-12-22T09:30:35.935122-04:00"
 }
