@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:57:46.823949+00:00",
+  "updated_at": "2026-12-23T01:10:34.218841+00:00",
   "bcb_fecha_corte": null,
   "p2p": null,
   "bancos": [
@@ -8,42 +8,42 @@
       "compra": 10.71,
       "venta": 12.01,
       "fuente": "bancounion.com.bo",
-      "actualizado": "2026-12-22T20:57:46.823949+00:00"
+      "actualizado": "2026-12-23T01:10:34.218841+00:00"
     },
     {
       "banco": "BCP",
       "compra": 11.21,
       "venta": 12.01,
       "fuente": "bcp.com.bo",
-      "actualizado": "2026-12-22T20:57:46.823949+00:00"
+      "actualizado": "2026-12-23T01:10:34.218841+00:00"
     },
     {
       "banco": "BISA",
       "compra": 11.01,
       "venta": 11.92,
       "fuente": "bisa.com",
-      "actualizado": "2026-12-22T20:57:46.823949+00:00"
+      "actualizado": "2026-12-23T01:10:34.218841+00:00"
     },
     {
       "banco": "BNB",
       "compra": 10.91,
       "venta": 12.01,
       "fuente": "bnb.com.bo",
-      "actualizado": "2026-12-22T20:57:46.823949+00:00"
+      "actualizado": "2026-12-23T01:10:34.218841+00:00"
     },
     {
       "banco": "BancoSol",
       "compra": 10.54,
       "venta": 11.96,
       "fuente": "bancosol.com.bo",
-      "actualizado": "2026-12-22T20:57:46.823949+00:00"
+      "actualizado": "2026-12-23T01:10:34.218841+00:00"
     },
     {
       "banco": "Mercantil SC",
       "compra": 10.7,
       "venta": 12.01,
       "fuente": "bmsc.com.bo",
-      "actualizado": "2026-12-22T20:57:46.823949+00:00"
+      "actualizado": "2026-12-23T01:10:34.218841+00:00"
     },
     {
       "banco": "Ganadero",
@@ -59,7 +59,7 @@
       "compra": 10.71,
       "venta": 12.01,
       "fuente": "baneco.com.bo",
-      "actualizado": "2026-12-22T20:57:46.823949+00:00"
+      "actualizado": "2026-12-23T01:10:34.218841+00:00"
     },
     {
       "banco": "FIE",
@@ -74,14 +74,14 @@
       "compra": 11.41,
       "venta": 12.01,
       "fuente": "bancofortaleza.com.bo",
-      "actualizado": "2026-12-22T20:57:46.823949+00:00"
+      "actualizado": "2026-12-23T01:10:34.218841+00:00"
     },
     {
       "banco": "Pyme de la Comunidad",
       "compra": 11.31,
       "venta": 11.96,
       "fuente": "bco.com.bo",
-      "actualizado": "2026-12-22T20:57:46.823949+00:00"
+      "actualizado": "2026-12-23T01:10:34.218841+00:00"
     },
     {
       "banco": "Nación Argentina",
