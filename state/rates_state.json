@@ -1,10 +1,10 @@
 {
   "oficial": 11.69,
-  "paralelo": 12.03,
+  "paralelo": 12.02,
   "last_daily_summary_date": "2026-12-29",
   "oficial_src": "bo.dolarapi.com (respaldo, puede tener retraso)",
   "paralelo_src": "Binance P2P directo",
   "eur_usdt": 0.938,
   "eur_usdt_src": "criptoya.com (respaldo, SIN filtrar por Wise/Santander/BTC)",
-  "updated_at": "2026-12-29T17:30:33.583289-04:00"
+  "updated_at": "2026-12-29T17:40:32.825691-04:00"
 }
