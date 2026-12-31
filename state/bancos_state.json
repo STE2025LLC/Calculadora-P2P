@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:04:33.333373+00:00",
+  "updated_at": "2026-12-31T00:34:20.077337+00:00",
   "bcb_fecha_corte": null,
   "p2p": null,
   "bancos": [
@@ -8,42 +8,43 @@
       "compra": 10.8,
       "venta": 12.1,
       "fuente": "bancounion.com.bo",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-30T19:04:33.333373+00:00",
+      "desactualizado": true
     },
     {
       "banco": "BCP",
       "compra": 11.3,
       "venta": 12.1,
       "fuente": "bcp.com.bo",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-31T00:34:20.077337+00:00"
     },
     {
       "banco": "BISA",
       "compra": 11.1,
       "venta": 12.08,
       "fuente": "bisa.com",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-31T00:34:20.077337+00:00"
     },
     {
       "banco": "BNB",
       "compra": 11.0,
       "venta": 12.1,
       "fuente": "bnb.com.bo",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-31T00:34:20.077337+00:00"
     },
     {
       "banco": "BancoSol",
       "compra": 10.62,
       "venta": 12.15,
       "fuente": "bancosol.com.bo",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-31T00:34:20.077337+00:00"
     },
     {
       "banco": "Mercantil SC",
       "compra": 10.79,
       "venta": 12.1,
       "fuente": "bmsc.com.bo",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-31T00:34:20.077337+00:00"
     },
     {
       "banco": "Ganadero",
@@ -59,28 +60,28 @@
       "compra": 10.8,
       "venta": 12.1,
       "fuente": "baneco.com.bo",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-31T00:34:20.077337+00:00"
     },
     {
       "banco": "FIE",
       "compra": 10.8,
       "venta": 12.15,
       "fuente": "bancofie.com.bo",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-31T00:34:20.077337+00:00"
     },
     {
       "banco": "Fortaleza",
       "compra": 11.5,
       "venta": 12.1,
       "fuente": "bancofortaleza.com.bo",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-31T00:34:20.077337+00:00"
     },
     {
       "banco": "Pyme de la Comunidad",
       "compra": 11.4,
       "venta": 12.05,
       "fuente": "bco.com.bo",
-      "actualizado": "2026-12-30T19:04:33.333373+00:00"
+      "actualizado": "2026-12-31T00:34:20.077337+00:00"
     },
     {
       "banco": "Nación Argentina",
@@ -92,6 +93,7 @@
     }
   ],
   "errores": [
+    "Unión: ConnectionError: HTTPSConnectionPool(host='www.bancounion.com.bo', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.bancounion.com.bo', port=443): Failed to resolve 'www.bancounion.com.bo' ([Errno -3] Temporary failure in name resolution)\"))",
     "Ganadero: ValueError: no encontré «T. Cambio Oficial» / «Valor Ref. Venta». Etiquetas vistas: ['ufv 3,40431 bs.', 't. cambio oficial 11,80 bs.', 't. cambio venta 12,12 bs.', 't. cambio compra 10,80 bs.']. Texto cerca:  trayectoria. conoce mas sobre nosotros. ufv 3,40431 bs. t. cambio oficial 11,80 bs. t. cambio venta 12,12 bs. t. cambio compra 10,80 bs. euro 12,53625 bs. cap 30.11.2026: 13.06% t",
     "Nación Argentina: HTTPError: 404 Client Error: Not Found for url: https://www.bna.com.bo/Home/CargarCotizaciones"
   ]
