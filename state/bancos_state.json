@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:48:57.652184+00:00",
+  "updated_at": "2027-01-01T02:27:54.493805+00:00",
   "bcb_fecha_corte": null,
   "p2p": null,
   "bancos": [
@@ -16,7 +16,7 @@
       "compra": 11.36,
       "venta": 12.16,
       "fuente": "bcp.com.bo",
-      "actualizado": "2026-12-31T21:48:57.652184+00:00"
+      "actualizado": "2027-01-01T02:27:54.493805+00:00"
     },
     {
       "banco": "BISA",
@@ -31,21 +31,21 @@
       "compra": 11.06,
       "venta": 12.16,
       "fuente": "bnb.com.bo",
-      "actualizado": "2026-12-31T21:48:57.652184+00:00"
+      "actualizado": "2027-01-01T02:27:54.493805+00:00"
     },
     {
       "banco": "BancoSol",
       "compra": 10.67,
       "venta": 12.21,
       "fuente": "bancosol.com.bo",
-      "actualizado": "2026-12-31T21:48:57.652184+00:00"
+      "actualizado": "2027-01-01T02:27:54.493805+00:00"
     },
     {
       "banco": "Mercantil SC",
       "compra": 10.85,
       "venta": 12.16,
       "fuente": "bmsc.com.bo",
-      "actualizado": "2026-12-31T21:48:57.652184+00:00"
+      "actualizado": "2027-01-01T02:27:54.493805+00:00"
     },
     {
       "banco": "Ganadero",
@@ -61,28 +61,28 @@
       "compra": 10.86,
       "venta": 12.16,
       "fuente": "baneco.com.bo",
-      "actualizado": "2026-12-31T21:48:57.652184+00:00"
+      "actualizado": "2027-01-01T02:27:54.493805+00:00"
     },
     {
       "banco": "FIE",
       "compra": 10.86,
       "venta": 12.21,
       "fuente": "bancofie.com.bo",
-      "actualizado": "2026-12-31T21:48:57.652184+00:00"
+      "actualizado": "2027-01-01T02:27:54.493805+00:00"
     },
     {
       "banco": "Fortaleza",
       "compra": 11.56,
       "venta": 12.16,
       "fuente": "bancofortaleza.com.bo",
-      "actualizado": "2026-12-31T21:48:57.652184+00:00"
+      "actualizado": "2027-01-01T02:27:54.493805+00:00"
     },
     {
       "banco": "Pyme de la Comunidad",
       "compra": 11.46,
       "venta": 12.11,
       "fuente": "bco.com.bo",
-      "actualizado": "2026-12-31T21:48:57.652184+00:00"
+      "actualizado": "2027-01-01T02:27:54.493805+00:00"
     },
     {
       "banco": "Nación Argentina",
